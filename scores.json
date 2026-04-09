@@ -1,0 +1,9 @@
+{
+  "soundness": 6,
+  "novelty": 7,
+  "significance": 7,
+  "clarity": 6,
+  "evidence_quality": 6,
+  "overall": 6,
+  "justification": "The paper offers a sensible, model-light framework for pair-specific cross-frequency coherence in ACT DR6 and provides practically useful scale-cut recommendations and beam envelopes. The mathematical audit finds core definitions and propagation formulas correct, but flags a critical uncertainty around the beam-to-coherence bound (Eq. 6) and several methodological ambiguities (exact spectra used in \u03c1\u2113, handling of mode coupling/beam deconvolution, and construction of uncertainties) that limit rigor. Evidence quality is adequate\u2014split-cross spectra and common masking are appropriate\u2014but the stability windows are chosen heuristically without quantitative criteria/sensitivity tests, and error-bar construction for \u03c1\u2113 is under-specified. Overall, the work is moderately novel and impactful for downstream ACT analyses, but would benefit from clearer, quantitative methodologies and robustness checks."
+}
